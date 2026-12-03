@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep BriefReady's client-callable AI boundary in `src/lib/*.functions.ts`, provider credentials and API requests in `*.server.ts`, and shared request/response validation in `src/lib/brief-validation.ts` so sensitive values stay server-side and the original request is checked consistently.
