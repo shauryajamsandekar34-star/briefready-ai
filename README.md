@@ -186,7 +186,7 @@ Use environment variable:
 
 
 
-GEMINI_API_KEY="AQ.Ab8RN6J_jZxNl8pKg8UwAzM3LbeoMCejgSaccqett-PvkOnDzA"
+GEMINI_API_KEY="YOUR_API_KEY"
 
 
 
