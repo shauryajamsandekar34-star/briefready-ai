@@ -125,6 +125,9 @@ function safeProviderError(status: number): Error {
   if (status === 401 || status === 403) {
     return new Error("The Gemini connection needs attention. Check the connection and try again.");
   }
+  if (status === 404) {
+    return new Error("The connected Gemini service cannot find the selected model. BriefReady needs an available model to continue.");
+  }
   if (status === 429) {
     return new Error("Gemini is currently at its usage limit. Try again later.");
   }
@@ -139,7 +142,7 @@ export async function analyzeBriefRequest(
   let response: Response;
   try {
     response = await fetch(
-      "https://connector-gateway.lovable.dev/udc_gemini_api/v1beta/models/gemini-2.5-flash:generateContent",
+      "https://connector-gateway.lovable.dev/udc_gemini_api/v1beta/models/gemini-3.5-flash-lite:generateContent",
       {
         method: "POST",
         headers: {
