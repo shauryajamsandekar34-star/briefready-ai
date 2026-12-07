@@ -13,7 +13,9 @@ import {
   FileText,
   Gauge,
   Layers3,
+  Linkedin,
   LoaderCircle,
+  Mail,
   MessageSquareText,
   ScanText,
   ShieldCheck,
@@ -411,6 +413,48 @@ function Index() {
             <p><span>02</span><strong>You review every draft.</strong> Human approval comes before any brief is finalized.</p>
             <p><span>03</span><strong>Requests aren’t saved by BriefReady.</strong> They are sent to Gemini for analysis; share only client information you are authorized to process.</p>
             <p><span>04</span><strong>The Gemini key stays server-side.</strong> It is not included in the page or browser code.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="developer-connect-title" className="developer-connect-section">
+          <div className="developer-connect-panel">
+            <div className="developer-attribution">
+              <p className="developer-built-label">Built by</p>
+              <p className="developer-name">Shaurya Jamsandekar</p>
+              <p className="developer-for-label">For</p>
+              <p className="developer-event">CodeAstra Hackathon '26</p>
+              <a
+                className="developer-org-link"
+                href="https://wecodecoders.in/"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                by WeCodeCoders
+              </a>
+            </div>
+            <h2 id="developer-connect-title">Connect with the Developer</h2>
+            <div aria-label="Developer contact links" className="developer-social-links">
+              <a
+                aria-label="Connect on LinkedIn"
+                className="developer-social-link"
+                href="https://www.linkedin.com/in/shaurya-jamsandekar-7b4287239/"
+                rel="noopener noreferrer"
+                target="_blank"
+                title="Connect on LinkedIn"
+              >
+                <Linkedin aria-hidden="true" />
+                <span className="developer-social-tooltip" role="tooltip">Connect on LinkedIn</span>
+              </a>
+              <a
+                aria-label="Send an Email"
+                className="developer-social-link"
+                href="mailto:shauryajamsandekar34@gmail.com"
+                title="Send an Email"
+              >
+                <Mail aria-hidden="true" />
+                <span className="developer-social-tooltip" role="tooltip">Send an Email</span>
+              </a>
+            </div>
           </div>
         </section>
       </main>
