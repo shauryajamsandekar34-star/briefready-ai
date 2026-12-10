@@ -1,6 +1,7 @@
 import { useServerFn } from "@tanstack/react-start";
 import { createFileRoute } from "@tanstack/react-router";
 import {
+  Award,
   ArrowRight,
   ArrowUpRight,
   Check,
@@ -22,7 +23,7 @@ import {
   Sparkles,
   WandSparkles,
 } from "lucide-react";
-import { useMemo, useRef, useState, type FormEvent } from "react";
+import { useMemo, useRef, useState, type CSSProperties, type FormEvent } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -431,6 +432,12 @@ function Index() {
               >
                 by WeCodeCoders
               </a>
+              <div className="developer-milestone">
+                <span className="developer-milestone-label">
+                  <Award aria-hidden="true" /> Top 50 project
+                </span>
+                <p>Selected from 1,000+ participants for Round 3 · CodeAstra India 2026</p>
+              </div>
             </div>
             <h2 id="developer-connect-title">Connect with the Developer</h2>
             <div aria-label="Developer contact links" className="developer-social-links">
@@ -527,7 +534,12 @@ function AnalysisDashboard({
 
       <section aria-label="Project completeness" className="completeness-panel">
         <div className="completeness-score">
-          <div className="score-number"><span>{analysis.completenessScore}</span><small>%</small></div>
+          <div
+            className="score-gauge"
+            style={{ "--score-progress": `${analysis.completenessScore}%` } as CSSProperties}
+          >
+            <div className="score-number"><span>{analysis.completenessScore}</span><small>%</small></div>
+          </div>
           <p>Project completeness</p>
         </div>
         <div className="completeness-detail">
